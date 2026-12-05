@@ -1,3 +1,7 @@
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
 class SingleHeadAttention(nn.Module):
     def __init__(self, embedding_dim: int, attention_dim: int):
         super().__init__()
